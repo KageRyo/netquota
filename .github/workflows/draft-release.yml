@@ -10,7 +10,7 @@ on:
         type: string
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   build-windows:
@@ -596,6 +596,8 @@ jobs:
     name: Create draft release
     needs: [build-windows, prepare-release-assets, smoke-test-windows, smoke-test-linux, verify-release-provenance]
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - name: Download release assets
         uses: actions/download-artifact@v8
