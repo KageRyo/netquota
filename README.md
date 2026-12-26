@@ -17,6 +17,10 @@
 
 NetQuota tracks the traffic reported by one network interface, keeps download and upload totals for your selected billing cycle on your device, and warns you before a quota is reached. It is designed for people who want a lightweight desktop reminder—not a network-management service, packet inspector, or cloud account.
 
+| Dashboard | Settings |
+| --- | --- |
+| <img src="docs/images/dashboard.png" alt="NetQuota dashboard showing the monitored interface, the next monthly reset, download, upload, and total usage against their quotas, and the remaining traffic" width="340"> | <img src="docs/images/settings.png" alt="NetQuota settings with the language, network interface, billing cycle, quotas and alert percentages, notifications, and startup options" width="400"> |
+
 ## Install
 
 ### Windows (x64)
