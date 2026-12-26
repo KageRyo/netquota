@@ -15,7 +15,7 @@
 [![Latest release](https://img.shields.io/github/v/release/KageRyo/netquota?display_name=tag&sort=semver)](https://github.com/KageRyo/netquota/releases)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-NetQuota tracks the traffic reported by one network interface, keeps download and upload totals for your selected billing cycle on your device, and warns you before a quota is reached. It is designed for people who want a lightweight desktop reminder—not a network-management service, packet inspector, or cloud account.
+NetQuota tracks the traffic reported by one network interface, keeps download and upload totals for your selected billing cycle on your device, and warns you before a quota is reached. It is a small desktop reminder. It does not manage your network or inspect packets, and it needs no cloud account.
 
 | Dashboard | Settings |
 | --- | --- |
