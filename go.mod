@@ -3,7 +3,7 @@ module github.com/KageRyo/netquota
 go 1.26.12
 
 require (
-	fyne.io/fyne/v2 v2.8.4
+	fyne.io/fyne/v2 v2.8.5
 	github.com/gen2brain/beeep v0.12.0
 	github.com/sergeymakinen/go-ico v1.0.0
 	github.com/shirou/gopsutil/v4 v4.26.11
