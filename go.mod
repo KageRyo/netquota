@@ -7,8 +7,8 @@ require (
 	github.com/gen2brain/beeep v0.12.0
 	github.com/sergeymakinen/go-ico v1.0.0
 	github.com/shirou/gopsutil/v4 v4.26.11
-	github.com/srwiley/oksvg v0.0.0-20221011165216-be6e8873101c
-	github.com/srwiley/rasterx v0.0.0-20220730225603-2ab79fcdd4ef
+	github.com/srwiley/oksvg v0.1.0
+	github.com/srwiley/rasterx v0.0.0-20261128041338-3ef3aeed05cd
 	golang.org/x/image v0.49.0
 	golang.org/x/sys v0.51.0
 )
