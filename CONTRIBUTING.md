@@ -4,7 +4,7 @@ Thanks for helping improve NetQuota. It is an open-source project, and small, re
 
 ## Required workflow: GitHub Flow
 
-Every contribution—including code, tests, documentation, and CI changes—must follow [GitHub Flow](https://docs.github.com/en/get-started/using-github/github-flow). Contributors must work on a short-lived branch and open a pull request; do not commit or push directly to `main`.
+Every contribution, including code, tests, documentation, and CI changes, must follow [GitHub Flow](https://docs.github.com/en/get-started/using-github/github-flow). Contributors must work on a short-lived branch and open a pull request; do not commit or push directly to `main`.
 
 1. **Create a branch.** Start from the latest `main` and use a short, descriptive branch name:
 
